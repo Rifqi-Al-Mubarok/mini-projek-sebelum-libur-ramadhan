@@ -1,0 +1,3 @@
+Admin: Username: admin, Password: admin123
+
+Santri: NIS: 12345, Password: santri123
